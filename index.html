@@ -4,78 +4,71 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Haroon Weds Fatima | Walima</title>
-<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cormorant+Garamond:wght@500;600&family=Amiri&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cormorant+Garamond:wght@500;600;700&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
-body{background:#fdf6e9;font-family:'Cormorant Garamond',serif;color:#2b2b2b;overflow-x:hidden}
-.petal{position:fixed;top:-40px;z-index:9999;pointer-events:none;animation:fall linear forwards}
+body{background:#efe6d0;font-family:'Cormorant Garamond',serif;color:#1e3a2a;overflow-x:hidden}
+.petal{position:fixed;top:-30px;z-index:9999;pointer-events:none;animation:fall linear forwards}
 @keyframes fall{to{transform:translateY(110vh) rotate(360deg)}}
-/* ENVELOPE / PARDA - Zeeshan style */
-#envelope{position:fixed;inset:0;z-index:100;background:linear-gradient(180deg,#0f3d2e,#0a2a1f);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:20px;transition:1s}
-#envelope.open{transform:translateY(-100%);opacity:0;pointer-events:none}
-.env-border{border:1px solid #c9a227;padding:30px 20px;width:100%;max-width:380px;border-radius:10px;position:relative}
-.env-border:before{content:"";position:absolute;inset:8px;border:1px solid #c9a22755;border-radius:8px}
-.small{letter-spacing:5px;font-size:11px;color:#c9a227;text-transform:uppercase}
-.names{font-family:'Great Vibes',cursive;font-size:58px;color:#fff;line-height:1.1;margin:18px 0}
-.names span{color:#c9a227}
-.urdu{font-family:'Amiri',serif;color:#e8d5a3;font-size:22px;margin:8px 0}
-.open-btn{background:#c9a227;color:#0a2a1f;border:none;padding:15px 30px;border-radius:50px;font-weight:bold;font-size:16px;margin-top:22px;cursor:pointer;box-shadow:0 10px 25px #0005}
-.hero{text-align:center;padding:50px 20px 20px}
-.hero h1{font-family:'Great Vibes',cursive;font-size:62px;line-height:1;color:#0f3d2e}
-.hero h1 span{color:#c9a227}
-.card{background:#fff;margin:16px;border:1px solid #e8d5a3;border-radius:18px;padding:24px;box-shadow:0 10px 30px #0001;text-align:center}
-.gold{color:#b9972f;letter-spacing:3px;font-size:12px;font-weight:bold}
-.btn{display:inline-block;background:#0f3d2e;color:#fff;padding:13px 24px;border-radius:30px;text-decoration:none;font-weight:bold;margin:8px 5px}
-.btn-gold{background:#c9a227;color:#000}
-.count{display:flex;gap:10px;justify-content:center;margin:18px 0}
-.count div{background:#0f3d2e;color:#fff;border-radius:12px;padding:12px 0;width:70px}
-.count b{font-size:24px;display:block}
-.count span{font-size:11px;color:#c9a227}
+.music{position:fixed;top:12px;right:12px;z-index:10000;background:#1e3a2a;color:#fff;border:none;padding:8px 14px;border-radius:20px;font-size:13px;cursor:pointer}
+/* 1 - DOOR */
+#door{position:fixed;inset:0;z-index:100;background:#7a8a6d;display:flex;align-items:center;justify-content:center;cursor:pointer;transition:1s}
+#door.open{transform:translateY(-100%);opacity:0;pointer-events:none}
+#door:before{content:"";position:absolute;left:50%;top:0;bottom:0;width:2px;background:#5a6a4d}
+.door-card{background:#fdf6e3;padding:28px 22px;text-align:center;border-radius:18px;border:3px solid #b8a86b;box-shadow:0 15px 40px #0004;max-width:280px;position:relative}
+.door-card:before{content:"🤍";position:absolute;top:-14px;left:50%;transform:translateX(-50%);background:#fdf6e3;padding:0 8px}
+.door-card h3{letter-spacing:3px;font-size:20px;color:#7a6a2a}
+/* 2 - CURTAIN */
+#curtain{position:fixed;inset:0;z-index:90;display:flex;transition:1.2s;background:#f5ecd7}
+#curtain.open{transform:translateY(-100%);opacity:0;pointer-events:none}
+.c-half{width:50%;background:linear-gradient(#fdf6e3,#e8dcc0);border:1px solid #d8c99a;display:flex;align-items:flex-end;justify-content:center;font-size:40px;padding-bottom:20px}
+.wrap{max-width:520px;margin:auto;padding:0 14px 40px;position:relative}
+.wrap:before,.wrap:after{content:"🌸";position:fixed;top:0;bottom:0;display:flex;align-items:center;font-size:14px;opacity:.4;z-index:0}
+.wrap:before{left:2px}.wrap:after{right:2px}
+.center{text-align:center;position:relative;z-index:2}
+.bism{font-family:'Amiri',serif;font-size:30px;line-height:1.4}
+.script{font-family:'Great Vibes',cursive;font-size:58px;line-height:1;color:#1e3a2a}
+.script span{color:#a07d1e}
+.parents{font-size:14px;letter-spacing:2px;font-weight:700}
+.card{background:#fdf6e3;margin:22px 0;border-radius:20px;padding:24px;box-shadow:0 10px 30px #0001;border:1px solid #e0d5b0}
+.photo{width:100%;border-radius:16px;border:4px solid #fff;box-shadow:0 10px 25px #0002;display:block}
+.heart{width:280px;height:250px;background:#7fb3a0;margin:18px auto;border-radius:50% 50% 50% 50% / 55% 55% 45% 45%;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;cursor:pointer;position:relative;overflow:hidden}
+.heart.covered:after{content:"";position:absolute;inset:0;background:#6ba48d}
+.btn{background:#1e3a2a;color:#fff;border:none;padding:14px 22px;border-radius:30px;font-weight:bold;cursor:pointer;text-decoration:none;display:inline-block;margin:8px 4px}
+.btn-gold{background:#a07d1e;color:#fff}
+input,select,textarea{width:100%;padding:12px 14px;border:1px solid #d8c99a;border-radius:12px;margin:6px 0 14px;font-family:inherit;font-size:16px;background:#fff}
+label{font-size:13px;letter-spacing:1px;font-weight:700;text-align:left;display:block}
+.row{display:flex;gap:10px}
+.row>div{flex:1}
+.divider{display:flex;align-items:center;gap:10px;justify-content:center;margin:16px 0;color:#a07d1e}
+.divider:before,.divider:after{content:"";height:1px;width:60px;background:#a07d1e}
+iframe{width:100%;height:220px;border:0;border-radius:14px}
 </style>
 </head>
 <body>
 
-<audio id="song" loop preload="auto">
-<source src="https://cdn.pixabay.com/audio/2023/10/22/audio_5e3a2d1b6b.mp3" type="audio/mpeg">
-<source src="https://www.bensound.com/bensound-music/bensound-tenderness.mp3" type="audio/mpeg">
-</audio>
+<audio id="song" loop preload="auto"><source src="https://cdn.pixabay.com/audio/2023/10/22/audio_5e3a2d1b6b.mp3" type="audio/mpeg"><source src="https://www.bensound.com/bensound-music/bensound-tenderness.mp3" type="audio/mpeg"></audio>
+<button class="music" id="musicBtn" onclick="toggleSong()">🔊 Song: Off</button>
 
-<!-- PARDA / ENVELOPE -->
-<div id="envelope">
-  <div class="env-border">
-    <div class="small">✦ Bismillah Hir Rahman Nir Raheem ✦</div>
-    <div class="urdu">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</div>
-    <div class="small" style="margin-top:15px">The Walima Of</div>
-    <div class="names">Haroon <span>&</span><br>Fatima</div>
-    <div style="color:#fff;letter-spacing:3px;font-size:13px">01 . 01 . 2027 &nbsp;|&nbsp; LAHORE</div>
-    <button class="open-btn" onclick="openInvite()">💌 Open Invitation</button>
-    <div style="color:#c9a227;font-size:12px;margin-top:12px">Tap to Open • Song ke sath</div>
+<!-- DOOR -->
+<div id="door" onclick="openDoor()">
+  <div class="door-card">
+    <div style="font-size:26px">🌿</div>
+    <div style="letter-spacing:4px;font-size:12px;margin:10px 0">✦ ✦ ✦</div>
+    <h3>TAP TO OPEN</h3>
+    <div style="letter-spacing:4px;font-size:12px;margin:10px 0">✦ ✦ ✦</div>
+    <div style="font-size:26px">🌿</div>
   </div>
 </div>
 
-<div class="hero">
-  <div class="gold">✦ WALIMA CEREMONY ✦</div>
-  <div style="font-family:Amiri;font-size:26px;margin:10px 0;color:#0f3d2e">وَلِيمَة</div>
-  <h1>Haroon <span>&</span> Fatima</h1>
-  <p style="font-size:19px;margin-top:12px;line-height:1.5">With the blessings of Allah & our families,<br>we invite you to celebrate our Walima.</p>
-  <button class="btn btn-gold" onclick="toggleSong()">🎵 Song On / Off</button>
+<!-- CURTAIN -->
+<div id="curtain">
+  <div class="c-half">🌹🌷<br>🌸</div>
+  <div class="c-half">🌸<br>🌷🌹</div>
 </div>
 
-<div class="card">
-  <div class="gold">SAVE THE DATE</div>
-  <h2 style="font-size:32px;margin:10px 0">Friday, 01 January 2027</h2>
-  <p>Daffodils Marquee, Johar Town, Lahore</p>
-  <div class="count">
-    <div><b id="d">00</b><span>DAYS</span></div>
-    <div><b id="h">00</b><span>HOURS</span></div>
-    <div><b id="m">00</b><span>MINS</span></div>
-    <div><b id="s">00</b><span>SECS</span></div>
-  </div>
-  <p style="font-size:17px;line-height:1.7">📍 Daffodils Marquee<br>Plot 79,80,81 Block FTC Johar Town<br>Opp. Expo Center Gate No.7, Lahore<br><br>🕖 Dinner: 7:00 PM</p>
-  <a class="btn" href="https://maps.google.com/?q=Daffodils+Marquee+Johar+Town+Lahore" target="_blank">📍 View Location</a>
-  <a class="btn btn-gold" href="https://wa.me/923000000000?text=Assalam-o-Alaikum! Main Walime me aa raha hun - Haroon & Fatima" target="_blank">✅ RSVP on WhatsApp</a>
-</div>
-
-<div class="card">
-  <div class="gold">WITH LOVE</div>
-  <p style="font-size:20px;margin-top:10px;line-height:1.6">Haroon Asif & Fatima<br
+<div class="wrap">
+  <!-- HERO -->
+  <div class="center" style="padding-top:30px">
+    <div style="font-size:28px">🌿 🌸 🌿</div>
+    <div
