@@ -12,7 +12,7 @@
             box-sizing: border-box;
         }
         body {
-            background: linear-gradient(135deg, #1a0b12 0%, #3d1424 100%);
+            background: radial-gradient(circle at top, #2e0d1a 0%, #12050b 100%);
             min-height: 100vh;
             display: flex;
             justify-content: center;
@@ -20,171 +20,136 @@
             font-family: 'Montserrat', sans-serif;
             padding: 20px;
             color: #fff;
-        }
-        .card {
-            background: rgba(255, 255, 255, 0.05);
-            backdrop-filter: blur(15px);
-            border: 2px solid #d4af37;
-            border-radius: 20px;
-            padding: 40px 25px;
-            max-width: 450px;
-            width: 100%;
-            text-align: center;
-            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.6);
+            overflow-x: hidden;
             position: relative;
-            overflow: hidden;
-            animation: fadeIn 1.2s ease-in-out;
         }
-        @keyframes fadeIn {
-            from { opacity: 0; transform: translateY(20px); }
-            to { opacity: 1; transform: translateY(0); }
+
+        /* Floating Sparkles / Petals */
+        .sparkle {
+            position: fixed;
+            width: 6px;
+            height: 6px;
+            background: #f3d06b;
+            border-radius: 50%;
+            opacity: 0.5;
+            pointer-events: none;
+            animation: floatUp 8s linear infinite;
+            z-index: 1;
         }
-        .bismillah {
-            font-size: 14px;
-            color: #d4af37;
-            letter-spacing: 2px;
-            margin-bottom: 15px;
+        @keyframes floatUp {
+            0% { transform: translateY(100vh) scale(0.5); opacity: 0; }
+            50% { opacity: 0.8; }
+            100% { transform: translateY(-10vh) scale(1.2); opacity: 0; }
+        }
+
+        /* Curtain Overlay (Parda) */
+        .curtain-overlay {
+            position: fixed;
+            inset: 0;
+            z-index: 999;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            transition: opacity 0.8s ease, visibility 0.8s ease;
+        }
+        .curtain-overlay.opened {
+            opacity: 0;
+            visibility: hidden;
+            pointer-events: none;
+        }
+        .curtain-panel {
+            position: fixed;
+            top: 0;
+            width: 50vw;
+            height: 100vh;
+            background:
+                repeating-linear-gradient(
+                    90deg,
+                    rgba(0, 0, 0, 0.28) 0px,
+                    rgba(0, 0, 0, 0.28) 12px,
+                    rgba(255, 215, 110, 0.08) 24px,
+                    rgba(0, 0, 0, 0.35) 36px
+                ),
+                linear-gradient(180deg, #580f28 0%, #330716 55%, #1d030c 100%);
+            border-bottom: 4px solid #d4af37;
+            box-shadow: inset 0 0 60px rgba(0, 0, 0, 0.75);
+            transition: transform 1.4s cubic-bezier(0.77, 0, 0.175, 1);
+            z-index: 999;
+        }
+        .curtain-left {
+            left: 0;
+            border-right: 2px solid rgba(212, 175, 55, 0.6);
+        }
+        .curtain-right {
+            right: 0;
+            border-left: 2px solid rgba(212, 175, 55, 0.6);
+        }
+        .curtain-overlay.opened .curtain-left {
+            transform: translateX(-100%);
+        }
+        .curtain-overlay.opened .curtain-right {
+            transform: translateX(100%);
+        }
+
+        .curtain-trigger {
+            position: relative;
+            z-index: 1001;
+            text-align: center;
+            background: rgba(20, 5, 11, 0.85);
+            backdrop-filter: blur(10px);
+            border: 2px solid #d4af37;
+            border-radius: 24px;
+            padding: 36px 28px;
+            max-width: 360px;
+            width: 90%;
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.8);
+            cursor: pointer;
+            animation: pulseGlow 2.4s infinite ease-in-out;
+        }
+        @keyframes pulseGlow {
+            0%, 100% { box-shadow: 0 0 20px rgba(212, 175, 55, 0.35); }
+            50% { box-shadow: 0 0 38px rgba(243, 208, 107, 0.7); }
+        }
+        .curtain-trigger .small-tag {
+            font-size: 11px;
+            letter-spacing: 2.5px;
             text-transform: uppercase;
+            color: #d4af37;
+            margin-bottom: 10px;
         }
-        .subtitle {
-            font-size: 13px;
-            color: #e0e0e0;
-            margin-bottom: 20px;
-            line-height: 1.5;
-        }
-        .couple-names {
+        .curtain-trigger h2 {
             font-family: 'Great Vibes', cursive;
-            font-size: 48px;
+            font-size: 42px;
             color: #f3d06b;
-            margin: 10px 0;
-            text-shadow: 0 2px 10px rgba(212, 175, 55, 0.4);
+            font-weight: 400;
+            margin-bottom: 8px;
         }
-        .amp {
-            font-size: 32px;
-            color: #fff;
-            display: block;
-            margin: -5px 0;
+        .curtain-trigger p {
+            font-size: 12px;
+            color: #e6d6dc;
+            margin-bottom: 22px;
         }
-        .event-badge {
+        .open-btn {
             display: inline-block;
-            background: linear-gradient(45deg, #d4af37, #f3d06b);
-            color: #1a0b12;
+            background: linear-gradient(45deg, #d4af37, #f7dc84);
+            color: #1c050e;
             font-family: 'Cinzel', serif;
             font-weight: 700;
-            padding: 8px 25px;
-            border-radius: 50px;
-            font-size: 18px;
-            margin: 20px 0;
-            letter-spacing: 1px;
-        }
-        .details {
-            margin: 20px 0;
-            border-top: 1px solid rgba(212, 175, 55, 0.3);
-            border-bottom: 1px solid rgba(212, 175, 55, 0.3);
-            padding: 20px 0;
-        }
-        .details p {
-            margin: 8px 0;
-            font-size: 15px;
-        }
-        .highlight {
-            color: #f3d06b;
-            font-weight: 600;
-        }
-        .btn-group {
-            display: flex;
-            flex-direction: column;
-            gap: 12px;
-            margin-top: 25px;
-        }
-        .btn {
-            text-decoration: none;
-            padding: 12px 20px;
-            border-radius: 10px;
-            font-weight: 600;
             font-size: 14px;
-            transition: all 0.3s ease;
-            display: block;
+            letter-spacing: 1px;
+            padding: 12px 26px;
+            border-radius: 50px;
+            border: none;
+            cursor: pointer;
+            transition: transform 0.25s ease;
         }
-        .btn-map {
-            background: #d4af37;
-            color: #1a0b12;
+        .curtain-trigger:hover .open-btn {
+            transform: scale(1.05);
         }
-        .btn-map:hover {
-            background: #f3d06b;
-            transform: scale(1.02);
-        }
-        .btn-rsvp {
-            border: 1px solid #d4af37;
-            color: #f3d06b;
-        }
-        .btn-rsvp:hover {
-            background: rgba(212, 175, 55, 0.15);
-        }
-    </style>
-</head>
-<body>
 
-<div class="card">
-    <div class="bismillah">In the name of Allah, the Most Beneficent & Merciful</div>
-    <p class="subtitle">Together with their families, joyfully invite you to celebrate the wedding of</p>
-    
-    <div class="couple-names">
-        <span id="groom-name">Haroon</span>
-        <span class="amp">&</span>
-        <span id="bride-name">Fatima</span>
-    </div>
-
-    <div class="event-badge" id="event-title">Walima Ceremony</div>
-
-    <div class="details">
-        <p>📅 <span class="highlight" id="event-date">Friday, January 1, 2027</span></p>
-        <p>⏰ <span id="event-time">7:00 PM (Dinner at 8:30 PM)</span></p>
-        <p>📍 <span class="highlight" id="event-venue">VENUE_YAHAN_LIKHEIN</span></p>
-    </div>
-
-    <div class="btn-group">
-        <a href="#" id="map-link" target="_blank" class="btn btn-map">📍 Open Location on Google Maps</a>
-        <a href="#" id="whatsapp-link" target="_blank" class="btn btn-rsvp">💬 Confirm Presence (WhatsApp)</a>
-    </div>
-</div>
-
-<script>
-    // ==========================================
-    // SIRF VENUE AUR WHATSAPP NUMBER CHANGE KAREIN
-    // ==========================================
-    const weddingData = {
-        groom: "Haroon",
-        bride: "Fatima",
-        whatsappNumber: "923001234567", // Apna WhatsApp number (92 ke sath, bina + ke)
-        
-        events: {
-            walima: {
-                title: "Walima Ceremony",
-                date: "Friday, January 1, 2027",
-                time: "7:00 PM (Dinner at 8:30 PM)",
-                venue: "Apne Hall / Venue ka Naam Aur Shehar Yahan Likhein",
-                mapUrl: "https://maps.google.com/?q=Apne+Venue+Ka+Naam" // Google Maps ka link paste karein
-            }
-        }
-    };
-    // ==========================================
-
-    const urlParams = new URLSearchParams(window.location.search);
-    const eventType = urlParams.get('event') ? urlParams.get('event').toLowerCase() : 'walima';
-    const selectedEvent = weddingData.events[eventType] || weddingData.events.walima;
-
-    document.getElementById('groom-name').innerText = weddingData.groom;
-    document.getElementById('bride-name').innerText = weddingData.bride;
-    document.getElementById('event-title').innerText = selectedEvent.title;
-    document.getElementById('event-date').innerText = selectedEvent.date;
-    document.getElementById('event-time').innerText = selectedEvent.time;
-    document.getElementById('event-venue').innerText = selectedEvent.venue;
-    document.getElementById('map-link').href = selectedEvent.mapUrl;
-
-    const rsvpMsg = encodeURIComponent(`Assalam-o-Alaikum! I am excited to confirm my presence at ${weddingData.groom} & ${weddingData.bride}'s ${selectedEvent.title} on ${selectedEvent.date}.`);
-    document.getElementById('whatsapp-link').href = `https://wa.me/${weddingData.whatsappNumber}?text=${rsvpMsg}`;
-</script>
-
-</body>
-</html>
+        /* Music Toggle Button */
+        .music-btn {
+            position: fixed;
+            top: 18px;
+            right: 18px;
+            z-index:
