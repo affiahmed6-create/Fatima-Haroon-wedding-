@@ -5,102 +5,60 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Haroon & Fatima - Walima</title>
 <style>
-*{
-  margin:0;
-  padding:0;
-  box-sizing:border-box;
-  font-family:Georgia,serif;
-}
-body{
-  background:#fff8e7;
-  text-align:center;
-  color:#222;
-}
-.hero{
-  min-height:100vh;
-  display:flex;
-  flex-direction:column;
-  justify-content:center;
-  padding:20px;
-  background: linear-gradient(to bottom, #fff8e7 0%, #ffeecf 100%);
-}
-.top{
-  color:#c9a227;
-  letter-spacing:4px;
-  font-size:14px;
-  font-weight:bold;
-}
-h1{
-  font-size:54px;
-  line-height:1.1;
-  margin:15px 0;
-  color:#222;
-}
-h1 span{
-  color:#c9a227;
-  font-size:64px;
-}
-p{
-  font-size:16px;
-  line-height:1.6;
-}
-.btn{
-  display:inline-block;
-  background:#c9a227;
-  color:#000;
-  padding:14px 28px;
-  border-radius:30px;
-  text-decoration:none;
-  font-weight:bold;
-  margin:10px 5px;
-  transition:0.3s;
-}
-.btn:hover{
-  background:#b08d1f;
-}
-.btn2{
-  background:#222;
-  color:#fff;
-}
-.btn2:hover{
-  background:#000;
-}
-.card{
-  background:#fff;
-  margin:20px;
-  border-radius:20px;
-  padding:25px;
-  box-shadow:0 10px 30px #0002;
-}
-h2{
-  color:#c9a227;
-  font-size:28px;
-  margin-bottom:10px;
-}
+*{margin:0;padding:0;box-sizing:border-box;font-family:Georgia,serif}
+body{background:#fff8e7;text-align:center;color:#222;overflow-x:hidden}
+.petal{position:fixed;top:-40px;z-index:9999;pointer-events:none;font-size:28px;animation:fall linear forwards}
+@keyframes fall{to{transform:translateY(110vh) rotate(360deg)}}
+.curtain{position:fixed;top:0;left:0;width:100%;height:100%;display:flex;z-index:100;transition:1s}
+.curtain.open{transform:translateY(-100%);opacity:0;pointer-events:none}
+.c-left,.c-right{width:50%;background:#8b0000;display:flex;align-items:center;justify-content:center;color:#ffd700;font-size:60px}
+.c-left{border-right:3px solid #ffd700}
+.btn{display:inline-block;background:#c9a227;color:#000;padding:14px 28px;border-radius:30px;text-decoration:none;font-weight:bold;margin:10px 5px;border:none;font-size:16px}
+.btn2{background:#222;color:#fff}
+.card{background:#fff;margin:20px;border-radius:20px;padding:25px;box-shadow:0 10px 30px #0002;position:relative;z-index:10}
+h1{font-size:54px;line-height:1.1;margin:15px 0} h1 span{color:#c9a227;font-size:64px}
 </style>
 </head>
 <body>
 
-<div class="hero">
-<div class="top">💍 WALIMA CEREMONY</div>
+<div class="curtain" id="curtain">
+  <div class="c-left">🌸</div>
+  <div class="c-right">🌸</div>
+</div>
+
+<div style="min-height:100vh;display:flex;flex-direction:column;justify-content:center;padding:20px;position:relative;z-index:10">
+<div style="color:#c9a227;letter-spacing:4px;font-size:14px;font-weight:bold">💍 WALIMA CEREMONY</div>
 <h1>Haroon Asif<br><span>&</span><br>Fatima</h1>
 <p>With the blessings of Allah & our families</p>
 <p style="margin:15px 0;font-size:20px"><b>Friday, 01 January 2027</b><br>Daffodils Marquee, Johar Town, Lahore</p>
-<a class="btn" href="#details">View Invitation ↓</a>
+<button class="btn" onclick="document.getElementById('curtain').classList.add('open')">💌 Open Invitation</button>
 </div>
 
-<div class="card" id="details">
-<h2>Walima Details</h2>
-<p style="margin:15px 0;line-height:1.8;font-size:18px">
-📍 Daffodils Marquee<br>
-Plot 79,80,81 Block FTC Johar Town<br>
-Opp. Expo Center Gate No.7, Lahore<br><br>
-🕖 Dinner: 7:00 PM
-</p>
+<div class="card">
+<h2 style="color:#c9a227">Walima Details</h2>
+<p style="margin:15px 0;line-height:1.8;font-size:18px">📍 Daffodils Marquee<br>Plot 79,80,81 Block FTC Johar Town<br>Opp. Expo Center Gate No.7, Lahore<br><br>🕖 Dinner: 7:00 PM</p>
 <a class="btn" href="https://maps.google.com/?q=Daffodils+Marquee+Johar+Town+Lahore" target="_blank">📍 View Location</a>
 <a class="btn btn2" href="https://wa.me/923000000000?text=Assalam-o-Alaikum! Main Walime me aa raha hun." target="_blank">✅ Confirm on WhatsApp</a>
 <p style="margin-top:15px;color:#888">Haroon Asif & Fatima<br>01 . 01 . 2027</p>
 </div>
 
+<script>
+// Parda khud 2 second me khul jayega
+setTimeout(()=>{ document.getElementById('curtain').classList.add('open'); }, 2000);
+
+// Phool hamesha girenge - parda ke upar
+function makeFlower(){
+  let p=document.createElement('div');
+  p.className='petal';
+  p.innerHTML=['🌸','🌺','🌹','💐','🌷','✨'][Math.floor(Math.random()*6)];
+  p.style.left=Math.random()*95+'vw';
+  p.style.fontSize=(24+Math.random()*22)+'px';
+  p.style.animationDuration=(2.5+Math.random()*2.5)+'s';
+  document.body.appendChild(p);
+  setTimeout(()=>p.remove(),6000);
+}
+setInterval(makeFlower, 250);
+for(let i=0;i<15;i++){ setTimeout(makeFlower, i*200); }
+</script>
 </body>
 </html>
