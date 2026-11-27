@@ -9,10 +9,11 @@
 body{background:#fff8e7;text-align:center;color:#222;overflow-x:hidden}
 .petal{position:fixed;top:-40px;z-index:9999;pointer-events:none;font-size:28px;animation:fall linear forwards}
 @keyframes fall{to{transform:translateY(110vh) rotate(360deg)}}
-.curtain{position:fixed;top:0;left:0;width:100%;height:100%;display:flex;z-index:100;transition:1s}
+.curtain{position:fixed;top:0;left:0;width:100%;height:100%;display:flex;z-index:100;transition:1.2s}
 .curtain.open{transform:translateY(-100%);opacity:0;pointer-events:none}
-.c-left,.c-right{width:50%;background:#8b0000;display:flex;align-items:center;justify-content:center;color:#ffd700;font-size:60px}
+.c-left,.c-right{width:50%;background:linear-gradient(#8b0000,#5c0000);display:flex;flex-direction:column;align-items:center;justify-content:center;color:#ffd700}
 .c-left{border-right:3px solid #ffd700}
+.open-btn{background:#ffd700;color:#5c0000;padding:16px 26px;border-radius:30px;border:none;font-size:18px;font-weight:bold;cursor:pointer;margin-top:20px;box-shadow:0 5px 15px #0005}
 .btn{display:inline-block;background:#c9a227;color:#000;padding:14px 28px;border-radius:30px;text-decoration:none;font-weight:bold;margin:10px 5px;border:none;font-size:16px}
 .btn2{background:#222;color:#fff}
 .card{background:#fff;margin:20px;border-radius:20px;padding:25px;box-shadow:0 10px 30px #0002;position:relative;z-index:10}
@@ -21,9 +22,22 @@ h1{font-size:54px;line-height:1.1;margin:15px 0} h1 span{color:#c9a227;font-size
 </head>
 <body>
 
+<!-- SONG -->
+<audio id="song" loop preload="auto">
+  <source src="https://cdn.pixabay.com/audio/2023/10/22/audio_5e3a2d1b6b.mp3" type="audio/mpeg">
+  <source src="https://www.bensound.com/bensound-music/bensound-tenderness.mp3" type="audio/mpeg">
+</audio>
+
+<!-- PARDA -->
 <div class="curtain" id="curtain">
-  <div class="c-left">🌸</div>
-  <div class="c-right">🌸</div>
+  <div class="c-left"><div style="font-size:60px">🌸</div><div style="font-size:20px;margin-top:10px">HAROON</div></div>
+  <div class="c-right"><div style="font-size:60px">🌸</div><div style="font-size:20px;margin-top:10px">FATIMA</div></div>
+  <div style="position:absolute;left:0;right:0;top:50%;transform:translateY(-50%);z-index:5;text-align:center">
+    <div style="color:#ffd700;font-size:14px;letter-spacing:4px">💍 WALIMA CEREMONY</div>
+    <div style="color:white;font-size:28px;margin:10px 0;font-family:Georgia">Haroon & Fatima</div>
+    <button class="open-btn" onclick="openInvite()">💌 Open Invitation</button>
+    <div style="color:#ffd700;font-size:12px;margin-top:10px">Tap karein - Parda khulega aur Song bajega</div>
+  </div>
 </div>
 
 <div style="min-height:100vh;display:flex;flex-direction:column;justify-content:center;padding:20px;position:relative;z-index:10">
@@ -31,7 +45,7 @@ h1{font-size:54px;line-height:1.1;margin:15px 0} h1 span{color:#c9a227;font-size
 <h1>Haroon Asif<br><span>&</span><br>Fatima</h1>
 <p>With the blessings of Allah & our families</p>
 <p style="margin:15px 0;font-size:20px"><b>Friday, 01 January 2027</b><br>Daffodils Marquee, Johar Town, Lahore</p>
-<button class="btn" onclick="document.getElementById('curtain').classList.add('open')">💌 Open Invitation</button>
+<button class="btn" onclick="toggleSong()">🎵 Song On / Off</button>
 </div>
 
 <div class="card">
@@ -43,10 +57,17 @@ h1{font-size:54px;line-height:1.1;margin:15px 0} h1 span{color:#c9a227;font-size
 </div>
 
 <script>
-// Parda khud 2 second me khul jayega
-setTimeout(()=>{ document.getElementById('curtain').classList.add('open'); }, 2000);
-
-// Phool hamesha girenge - parda ke upar
+let started=false;
+function openInvite(){
+  document.getElementById('curtain').classList.add('open');
+  let s=document.getElementById('song');
+  s.play().catch(()=>{});
+  if(!started){ started=true; setInterval(makeFlower,250); for(let i=0;i<15;i++) setTimeout(makeFlower,i*200); }
+}
+function toggleSong(){
+  let s=document.getElementById('song');
+  if(s.paused) s.play(); else s.pause();
+}
 function makeFlower(){
   let p=document.createElement('div');
   p.className='petal';
@@ -57,8 +78,6 @@ function makeFlower(){
   document.body.appendChild(p);
   setTimeout(()=>p.remove(),6000);
 }
-setInterval(makeFlower, 250);
-for(let i=0;i<15;i++){ setTimeout(makeFlower, i*200); }
 </script>
 </body>
 </html>
