@@ -3,81 +3,79 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Haroon & Fatima - Walima</title>
+<title>Haroon Weds Fatima | Walima</title>
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cormorant+Garamond:wght@500;600&family=Amiri&display=swap" rel="stylesheet">
 <style>
-*{margin:0;padding:0;box-sizing:border-box;font-family:Georgia,serif}
-body{background:#fff8e7;text-align:center;color:#222;overflow-x:hidden}
-.petal{position:fixed;top:-40px;z-index:9999;pointer-events:none;font-size:28px;animation:fall linear forwards}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#fdf6e9;font-family:'Cormorant Garamond',serif;color:#2b2b2b;overflow-x:hidden}
+.petal{position:fixed;top:-40px;z-index:9999;pointer-events:none;animation:fall linear forwards}
 @keyframes fall{to{transform:translateY(110vh) rotate(360deg)}}
-.curtain{position:fixed;top:0;left:0;width:100%;height:100%;display:flex;z-index:100;transition:1.2s}
-.curtain.open{transform:translateY(-100%);opacity:0;pointer-events:none}
-.c-left,.c-right{width:50%;background:linear-gradient(#8b0000,#5c0000);display:flex;flex-direction:column;align-items:center;justify-content:center;color:#ffd700}
-.c-left{border-right:3px solid #ffd700}
-.open-btn{background:#ffd700;color:#5c0000;padding:16px 26px;border-radius:30px;border:none;font-size:18px;font-weight:bold;cursor:pointer;margin-top:20px;box-shadow:0 5px 15px #0005}
-.btn{display:inline-block;background:#c9a227;color:#000;padding:14px 28px;border-radius:30px;text-decoration:none;font-weight:bold;margin:10px 5px;border:none;font-size:16px}
-.btn2{background:#222;color:#fff}
-.card{background:#fff;margin:20px;border-radius:20px;padding:25px;box-shadow:0 10px 30px #0002;position:relative;z-index:10}
-h1{font-size:54px;line-height:1.1;margin:15px 0} h1 span{color:#c9a227;font-size:64px}
+/* ENVELOPE / PARDA - Zeeshan style */
+#envelope{position:fixed;inset:0;z-index:100;background:linear-gradient(180deg,#0f3d2e,#0a2a1f);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:20px;transition:1s}
+#envelope.open{transform:translateY(-100%);opacity:0;pointer-events:none}
+.env-border{border:1px solid #c9a227;padding:30px 20px;width:100%;max-width:380px;border-radius:10px;position:relative}
+.env-border:before{content:"";position:absolute;inset:8px;border:1px solid #c9a22755;border-radius:8px}
+.small{letter-spacing:5px;font-size:11px;color:#c9a227;text-transform:uppercase}
+.names{font-family:'Great Vibes',cursive;font-size:58px;color:#fff;line-height:1.1;margin:18px 0}
+.names span{color:#c9a227}
+.urdu{font-family:'Amiri',serif;color:#e8d5a3;font-size:22px;margin:8px 0}
+.open-btn{background:#c9a227;color:#0a2a1f;border:none;padding:15px 30px;border-radius:50px;font-weight:bold;font-size:16px;margin-top:22px;cursor:pointer;box-shadow:0 10px 25px #0005}
+.hero{text-align:center;padding:50px 20px 20px}
+.hero h1{font-family:'Great Vibes',cursive;font-size:62px;line-height:1;color:#0f3d2e}
+.hero h1 span{color:#c9a227}
+.card{background:#fff;margin:16px;border:1px solid #e8d5a3;border-radius:18px;padding:24px;box-shadow:0 10px 30px #0001;text-align:center}
+.gold{color:#b9972f;letter-spacing:3px;font-size:12px;font-weight:bold}
+.btn{display:inline-block;background:#0f3d2e;color:#fff;padding:13px 24px;border-radius:30px;text-decoration:none;font-weight:bold;margin:8px 5px}
+.btn-gold{background:#c9a227;color:#000}
+.count{display:flex;gap:10px;justify-content:center;margin:18px 0}
+.count div{background:#0f3d2e;color:#fff;border-radius:12px;padding:12px 0;width:70px}
+.count b{font-size:24px;display:block}
+.count span{font-size:11px;color:#c9a227}
 </style>
 </head>
 <body>
 
-<!-- SONG -->
 <audio id="song" loop preload="auto">
-  <source src="https://cdn.pixabay.com/audio/2023/10/22/audio_5e3a2d1b6b.mp3" type="audio/mpeg">
-  <source src="https://www.bensound.com/bensound-music/bensound-tenderness.mp3" type="audio/mpeg">
+<source src="https://cdn.pixabay.com/audio/2023/10/22/audio_5e3a2d1b6b.mp3" type="audio/mpeg">
+<source src="https://www.bensound.com/bensound-music/bensound-tenderness.mp3" type="audio/mpeg">
 </audio>
 
-<!-- PARDA -->
-<div class="curtain" id="curtain">
-  <div class="c-left"><div style="font-size:60px">🌸</div><div style="font-size:20px;margin-top:10px">HAROON</div></div>
-  <div class="c-right"><div style="font-size:60px">🌸</div><div style="font-size:20px;margin-top:10px">FATIMA</div></div>
-  <div style="position:absolute;left:0;right:0;top:50%;transform:translateY(-50%);z-index:5;text-align:center">
-    <div style="color:#ffd700;font-size:14px;letter-spacing:4px">💍 WALIMA CEREMONY</div>
-    <div style="color:white;font-size:28px;margin:10px 0;font-family:Georgia">Haroon & Fatima</div>
+<!-- PARDA / ENVELOPE -->
+<div id="envelope">
+  <div class="env-border">
+    <div class="small">✦ Bismillah Hir Rahman Nir Raheem ✦</div>
+    <div class="urdu">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</div>
+    <div class="small" style="margin-top:15px">The Walima Of</div>
+    <div class="names">Haroon <span>&</span><br>Fatima</div>
+    <div style="color:#fff;letter-spacing:3px;font-size:13px">01 . 01 . 2027 &nbsp;|&nbsp; LAHORE</div>
     <button class="open-btn" onclick="openInvite()">💌 Open Invitation</button>
-    <div style="color:#ffd700;font-size:12px;margin-top:10px">Tap karein - Parda khulega aur Song bajega</div>
+    <div style="color:#c9a227;font-size:12px;margin-top:12px">Tap to Open • Song ke sath</div>
   </div>
 </div>
 
-<div style="min-height:100vh;display:flex;flex-direction:column;justify-content:center;padding:20px;position:relative;z-index:10">
-<div style="color:#c9a227;letter-spacing:4px;font-size:14px;font-weight:bold">💍 WALIMA CEREMONY</div>
-<h1>Haroon Asif<br><span>&</span><br>Fatima</h1>
-<p>With the blessings of Allah & our families</p>
-<p style="margin:15px 0;font-size:20px"><b>Friday, 01 January 2027</b><br>Daffodils Marquee, Johar Town, Lahore</p>
-<button class="btn" onclick="toggleSong()">🎵 Song On / Off</button>
+<div class="hero">
+  <div class="gold">✦ WALIMA CEREMONY ✦</div>
+  <div style="font-family:Amiri;font-size:26px;margin:10px 0;color:#0f3d2e">وَلِيمَة</div>
+  <h1>Haroon <span>&</span> Fatima</h1>
+  <p style="font-size:19px;margin-top:12px;line-height:1.5">With the blessings of Allah & our families,<br>we invite you to celebrate our Walima.</p>
+  <button class="btn btn-gold" onclick="toggleSong()">🎵 Song On / Off</button>
 </div>
 
 <div class="card">
-<h2 style="color:#c9a227">Walima Details</h2>
-<p style="margin:15px 0;line-height:1.8;font-size:18px">📍 Daffodils Marquee<br>Plot 79,80,81 Block FTC Johar Town<br>Opp. Expo Center Gate No.7, Lahore<br><br>🕖 Dinner: 7:00 PM</p>
-<a class="btn" href="https://maps.google.com/?q=Daffodils+Marquee+Johar+Town+Lahore" target="_blank">📍 View Location</a>
-<a class="btn btn2" href="https://wa.me/923000000000?text=Assalam-o-Alaikum! Main Walime me aa raha hun." target="_blank">✅ Confirm on WhatsApp</a>
-<p style="margin-top:15px;color:#888">Haroon Asif & Fatima<br>01 . 01 . 2027</p>
+  <div class="gold">SAVE THE DATE</div>
+  <h2 style="font-size:32px;margin:10px 0">Friday, 01 January 2027</h2>
+  <p>Daffodils Marquee, Johar Town, Lahore</p>
+  <div class="count">
+    <div><b id="d">00</b><span>DAYS</span></div>
+    <div><b id="h">00</b><span>HOURS</span></div>
+    <div><b id="m">00</b><span>MINS</span></div>
+    <div><b id="s">00</b><span>SECS</span></div>
+  </div>
+  <p style="font-size:17px;line-height:1.7">📍 Daffodils Marquee<br>Plot 79,80,81 Block FTC Johar Town<br>Opp. Expo Center Gate No.7, Lahore<br><br>🕖 Dinner: 7:00 PM</p>
+  <a class="btn" href="https://maps.google.com/?q=Daffodils+Marquee+Johar+Town+Lahore" target="_blank">📍 View Location</a>
+  <a class="btn btn-gold" href="https://wa.me/923000000000?text=Assalam-o-Alaikum! Main Walime me aa raha hun - Haroon & Fatima" target="_blank">✅ RSVP on WhatsApp</a>
 </div>
 
-<script>
-let started=false;
-function openInvite(){
-  document.getElementById('curtain').classList.add('open');
-  let s=document.getElementById('song');
-  s.play().catch(()=>{});
-  if(!started){ started=true; setInterval(makeFlower,250); for(let i=0;i<15;i++) setTimeout(makeFlower,i*200); }
-}
-function toggleSong(){
-  let s=document.getElementById('song');
-  if(s.paused) s.play(); else s.pause();
-}
-function makeFlower(){
-  let p=document.createElement('div');
-  p.className='petal';
-  p.innerHTML=['🌸','🌺','🌹','💐','🌷','✨'][Math.floor(Math.random()*6)];
-  p.style.left=Math.random()*95+'vw';
-  p.style.fontSize=(24+Math.random()*22)+'px';
-  p.style.animationDuration=(2.5+Math.random()*2.5)+'s';
-  document.body.appendChild(p);
-  setTimeout(()=>p.remove(),6000);
-}
-</script>
-</body>
-</html>
+<div class="card">
+  <div class="gold">WITH LOVE</div>
+  <p style="font-size:20px;margin-top:10px;line-height:1.6">Haroon Asif & Fatima<br
