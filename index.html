@@ -8,103 +8,110 @@
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
 html,body{width:100%;height:100%;background:#fdf6e3;font-family:'Cormorant Garamond',serif;overflow:hidden}
-/* DECK - SWIPE WALA */
 #deck{width:100%;height:100dvh;overflow-y:scroll;scroll-snap-type:y mandatory;scroll-behavior:smooth}
-.slide{width:100%;height:100dvh;min-height:100dvh;scroll-snap-align:start;scroll-snap-stop:always;position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:20px 14px;overflow:hidden}
-.next{position:absolute;bottom:16px;left:50%;transform:translateX(-50%);background:#8b1e2d;color:#fff;border:none;padding:11px 22px;border-radius:30px;font-weight:bold;font-size:14px;z-index:5;box-shadow:0 6px 18px #0003;white-space:nowrap}
-.hint{position:absolute;top:12px;left:50%;transform:translateX(-50%);font-size:11px;letter-spacing:2px;color:#888}
+.slide{width:100%;height:100dvh;min-height:100dvh;scroll-snap-align:start;scroll-snap-stop:always;position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:18px 14px 70px;overflow:hidden}
+.next{position:absolute;bottom:14px;left:50%;transform:translateX(-50%);background:#8b1e2d;color:#fff;border:none;padding:11px 22px;border-radius:30px;font-weight:bold;font-size:14px;z-index:5;box-shadow:0 6px 18px #0003;white-space:nowrap}
+.hint{position:absolute;top:10px;left:50%;transform:translateX(-50%);font-size:11px;letter-spacing:3px;color:#a07d1e;font-weight:bold}
 .script{font-family:'Great Vibes',cursive;font-size:52px;line-height:1.1;color:#5a1a1a;text-align:center}
 .script span{color:#a07d1e}
-.bism{font-family:'Amiri',serif;font-size:30px;color:#1a0f0a;text-align:center;line-height:1.4}
-.card{width:100%;max-width:420px;background:#fff7e6;border:2px solid #e8d5a0;border-radius:18px;padding:22px 16px;text-align:center;color:#1a0f0a;box-shadow:0 10px 30px #0002}
-.btn{background:#8b1e2d;color:#fff;border:none;padding:14px 20px;border-radius:30px;font-weight:bold;text-decoration:none;display:inline-block;margin:8px 4px;font-size:14px}
+.bism{font-family:'Amiri',serif;font-size:30px;color:#1a0f0a;text-align:center;line-height:1.5}
+.card{width:100%;max-width:420px;background:rgba(255,247,230,.96);border:2px solid #e8d5a0;border-radius:18px;padding:20px 16px;text-align:center;color:#1a0f0a;box-shadow:0 10px 30px #0002}
+.btn{background:#8b1e2d;color:#fff;border:none;padding:13px 20px;border-radius:30px;font-weight:bold;text-decoration:none;display:inline-block;margin:8px 4px;font-size:14px}
 .btn-gold{background:#a07d1e}
 input,select,textarea{width:100%;padding:12px;border:1px solid #d8c99a;border-radius:12px;margin:6px 0 10px;font-size:15px;background:#fff;color:#000}
 label{font-size:11px;letter-spacing:1px;font-weight:700;text-align:left;display:block}
 .row{display:flex;gap:10px}.row>div{flex:1}
-.heart{width:230px;height:205px;background:#8b1e2d;margin:14px auto;border-radius:50% 50% 50% 50% / 55% 55% 45% 45%;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;position:relative;overflow:hidden}
+.heart{width:230px;height:205px;background:#8b1e2d;margin:12px auto;border-radius:50% 50% 50% 50% / 55% 55% 45% 45%;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;position:relative;overflow:hidden}
+.orn{font-size:20px;letter-spacing:6px;color:#c9a86a;text-align:center}
+.dua{font-style:italic;font-size:15px;color:#5a1a1a;line-height:1.6}
 </style>
 </head>
 <body>
 <div id="deck">
 
-<!-- 1 - LIFAFA - POORI SCREEN -->
+<!-- 1 - LIFAFA -->
 <div class="slide" style="background:#f5ead2" onclick="document.getElementById('deck').scrollBy({top:window.innerHeight,behavior:'smooth'})">
-  <div style="width:100%;max-width:420px">
-    <div style="height:130px;background:#f9f1d8;border:2px solid #c9a86a;border-bottom:none;border-radius:120px 120px 0 0;display:flex;align-items:center;justify-content:center;font-size:22px">🌸🌹🌷🌸🌹🌷</div>
-    <div style="background:#fdf6e3;border:2px solid #c9a86a;border-top:none;padding:28px 16px 30px;text-align:center">
-      <div style="width:86px;height:86px;background:#8b1e2d;border-radius:50%;margin:-45px auto 12px;display:flex;align-items:center;justify-content:center;color:#f5d67a;font-size:32px;border:3px solid #6d1420">🌹</div>
+  <div class="orn">✦ ─── 🌹 ─── ✦</div>
+  <div style="width:100%;max-width:420px;margin:12px 0">
+    <div style="height:120px;background:#f9f1d8;border:2px solid #c9a86a;border-bottom:none;border-radius:120px 120px 0 0;display:flex;align-items:center;justify-content:center;font-size:22px">🌸🌹🌷🌸🌹🌷</div>
+    <div style="background:#fdf6e3;border:2px solid #c9a86a;border-top:none;padding:26px 16px 26px;text-align:center">
+      <div style="width:86px;height:86px;background:#8b1e2d;border-radius:50%;margin:-45px auto 10px;display:flex;align-items:center;justify-content:center;color:#f5d67a;font-size:32px;border:3px solid #6d1420">🌹</div>
+      <div class="bism" style="font-size:22px">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</div>
       <div style="font-family:'Great Vibes';font-size:46px;color:#5a1a1a">Wedding Invitation</div>
-      <div style="font-size:13px;letter-spacing:3px;color:#8b1e2d;font-weight:bold;margin-top:8px">🌿 HAROON & FATIMA 🌿</div>
+      <div style="font-size:13px;letter-spacing:3px;color:#8b1e2d;font-weight:bold">🌿 HAROON & FATIMA 🌿</div>
+      <div class="dua" style="margin-top:10px">Two hearts, one beautiful journey<br>written by Allah 🤲</div>
       <div style="font-size:13px;letter-spacing:4px;color:#8b1e2d;font-weight:bold;margin-top:12px">✦ TAP TO OPEN ✦</div>
-      <p style="font-size:12px;color:#888;margin-top:8px">Click karo - poora khulega</p>
     </div>
   </div>
-  <p style="color:#8b1e2d;font-size:11px;letter-spacing:2px;margin-top:14px">HAROON WEDS FATIMA • WALIMA • 01 JAN 2027</p>
-  <div style="font-size:26px;margin-top:14px">👇</div>
-  <p style="font-size:12px;color:#888">Swipe up ya Tap karo</p>
+  <div class="orn">🌹 🌸 🌹 🌸 🌹</div>
+  <p style="color:#8b1e2d;font-size:11px;letter-spacing:2px;margin-top:10px">HAROON WEDS FATIMA • WALIMA • 01 JAN 2027</p>
+  <div style="font-size:24px;margin-top:10px">👇</div>
 </div>
 
-<!-- 2 - HERO - POORI SCREEN -->
-<div class="slide" style="background:url('https://images.unsplash.com/photo-1519741497674-611481863552?w=900&q=80') center/cover;padding:0">
-  <div style="position:absolute;inset:0;background:linear-gradient(transparent 30%,rgba(0,0,0,.6))"></div>
-  <div style="position:relative;z-index:2;width:100%;max-width:420px;background:#fdf6e3;margin:0 14px 20px;padding:22px 16px;text-align:center;border-radius:14px;border:2px solid #c9a86a">
-    <div class="bism">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</div>
-    <p style="font-style:italic;font-size:13px;color:#333">IN THE NAME OF ALLAH, THE MOST GRACIOUS, THE MOST MERCIFUL</p>
-    <div class="script" style="margin-top:10px">Haroon & Fatima</div>
-    <p style="letter-spacing:2px;font-size:12px;font-weight:700">WALIMA CEREMONY • LAHORE</p>
+<!-- 2 - HERO -->
+<div class="slide" style="background:url('https://images.unsplash.com/photo-1519741497674-611481863552?w=900&q=80') center/cover;padding:0 14px 70px">
+  <div style="position:absolute;inset:0;background:linear-gradient(transparent 20%,rgba(0,0,0,.65))"></div>
+  <div style="position:relative;z-index:2;text-align:center;color:#fff;margin-top:-40px"><div style="font-size:28px">🤲 ✨ 🤲</div><div class="bism" style="color:#fff;font-size:26px">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</div><p style="font-style:italic;font-size:13px">IN THE NAME OF ALLAH, THE MOST GRACIOUS, THE MOST MERCIFUL</p></div>
+  <div style="position:relative;z-index:2;width:100%;max-width:420px;background:#fdf6e3;margin:16px 0 0;padding:20px 16px;text-align:center;border-radius:14px;border:2px solid #c9a86a">
+    <div class="script">Haroon & Fatima</div>
+    <div class="orn">✦ ─── ❤️ ─── ✦</div>
+    <p style="letter-spacing:2px;font-size:12px;font-weight:700;margin-top:6px">WALIMA CEREMONY • LAHORE</p>
+    <p class="dua">Allah ne do dilon ko<br>ek khoobsurat rishtay me jor diya</p>
+    <div style="font-size:22px;margin-top:8px">🌹 🕌 🌹</div>
   </div>
   <button class="next" onclick="document.getElementById('deck').scrollBy({top:window.innerHeight,behavior:'smooth'})">Next 👇</button>
 </div>
 
-<!-- 3 - WELCOME - POORI SCREEN -->
-<div class="slide" style="background:#fdf6e3">
-  <div class="hint">2 / 7</div>
-  <div class="card"><div class="bism">وَخَلَقْنَاكُمْ أَزْوَاجًا</div><p style="font-style:italic;margin:10px 0">"And We created you in pairs"<br>Surah An-Naba [78:8]</p><p style="margin-top:14px;font-size:20px">We are honored to welcome you to the Walima ceremony of<br><b>Haroon</b> Son of Mr. & Mrs. Asif<br><b>& Fatima</b> Daughter of Mr. & Mrs. Ahmed ❤️</p></div>
+<!-- 3 - QURAN AYAT -->
+<div class="slide" style="background:linear-gradient(#fdf6e3,#f5ead2)">
+  <div class="hint">AYAT • 1 / 7</div>
+  <div class="orn">☪️ ✦ ☪️</div>
+  <div class="card" style="margin-top:12px"><div class="bism">وَخَلَقْنَاكُمْ أَزْوَاجًا</div><p style="font-style:italic;margin:10px 0">"And We created you in pairs"<br><b>Surah An-Naba [78:8]</b></p><div class="orn">─ ─ ─</div><p style="margin-top:12px;font-size:19px">We are honored to welcome you to the Walima ceremony of<br><b>Haroon</b> Son of Mr. & Mrs. Asif<br><b>& Fatima</b> Daughter of Mr. & Mrs. Ahmed ❤️</p></div>
+  <div class="card" style="margin-top:12px;padding:14px;background:#8b1e2d;color:#fff;border:none"><p class="dua" style="color:#ffe9a8">🤲 Allah is bandhan ko mohabbat, rehmat aur barkat se bhar de. Ameen.</p></div>
   <button class="next" onclick="document.getElementById('deck').scrollBy({top:window.innerHeight,behavior:'smooth'})">Next 👇</button>
 </div>
 
-<!-- 4 - SAVE THE DATE - POORI SCREEN -->
-<div class="slide" style="background:#fdf6e3">
-  <div class="hint">3 / 7</div>
-  <div class="script" style="font-size:46px">Save The Date</div>
-  <div class="heart" onclick="document.getElementById('heartCover').style.display='none'"><div id="heartCover" style="position:absolute;inset:0;background:#6d1420;display:flex;flex-direction:column;align-items:center;justify-content:center;z-index:2"><div>✨ ❤️ ✨</div><b>Tap Here</b><i>To reveal date</i></div><div><div style="font-size:12px;letter-spacing:2px">SAVE THE DATE</div><div style="font-family:'Great Vibes';font-size:38px">01 January 2027</div><div>Friday • Lahore</div></div></div>
-  <a class="btn" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Walima+Haroon+%26+Fatima&dates=20270101T140000Z/20270101T180000Z&details=Walima+at+Daffodils+Marquee+Johar+Town+Lahore&location=Daffodils+Marquee+Johar+Town+Lahore" target="_blank">📅 SAVE TO CALENDAR</a>
+<!-- 4 - SAVE THE DATE -->
+<div class="slide" style="background:url('https://images.unsplash.com/photo-1511285560929-80b456fea0bc?w=800&q=80') center/cover">
+  <div style="position:absolute;inset:0;background:rgba(253,246,227,.92)"></div>
+  <div style="position:relative;z-index:2;text-align:center"><div class="hint" style="position:static">SAVE THE DATE • 2 / 7</div><div class="script" style="font-size:46px;margin-top:8px">Save The Date</div><div class="orn">🌸 ─── 🌹 ─── 🌸</div></div>
+  <div class="heart" style="position:relative;z-index:2" onclick="document.getElementById('heartCover').style.display='none'"><div id="heartCover" style="position:absolute;inset:0;background:#6d1420;display:flex;flex-direction:column;align-items:center;justify-content:center;z-index:2"><div>✨ ❤️ ✨</div><b>Tap Here</b><i>To reveal date</i></div><div><div style="font-size:12px;letter-spacing:2px">SAVE THE DATE</div><div style="font-family:'Great Vibes';font-size:38px">01 January 2027</div><div>Friday • Lahore</div></div></div>
+  <div style="position:relative;z-index:2" class="card"><p class="dua">Jab do dil Allah ke liye milte hain,<br>to wo din sab se khoobsurat hota hai ✨</p><a class="btn" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Walima+Haroon+%26+Fatima&dates=20270101T140000Z/20270101T180000Z&details=Walima+at+Daffodils+Marquee+Johar+Town+Lahore&location=Daffodils+Marquee+Johar+Town+Lahore" target="_blank">📅 SAVE TO CALENDAR</a></div>
   <button class="next" onclick="document.getElementById('deck').scrollBy({top:window.innerHeight,behavior:'smooth'})">Next 👇</button>
 </div>
 
-<!-- 5 - WALIMA VENUE - POORI SCREEN -->
+<!-- 5 - WALIMA VENUE -->
 <div class="slide" style="background:url('https://images.unsplash.com/photo-1519167758481-83f550bb49b3?w=800&q=80') center/cover">
-  <div style="position:absolute;inset:0;background:rgba(0,0,0,.45)"></div>
-  <div class="hint" style="color:#fff">4 / 7</div>
-  <div class="card" style="position:relative;z-index:2;background:rgba(0,0,0,.75);border:none;color:#fff"><h2 style="font-family:'Great Vibes';font-size:50px">Walima</h2><p>FRIDAY, JAN 01, 2027</p><p style="margin:12px 0">Guest Arrival 🕖 7:00 PM<br>Dinner 🕗 8:00 PM</p><p style="font-weight:bold">Daffodils Marquee, Johar Town, Lahore</p><p style="font-size:13px">Plot 79,80,81 Block FTC Johar Town, Opp. Expo Center Gate No.7</p><a class="btn" href="https://maps.google.com/?q=Daffodils+Marquee+Johar+Town+Lahore" target="_blank">📍 LOCATION</a></div>
+  <div style="position:absolute;inset:0;background:rgba(0,0,0,.55)"></div>
+  <div style="position:relative;z-index:2;text-align:center;color:#fff"><div class="hint" style="position:static;color:#ffd97a">WALIMA • 3 / 7</div><div style="font-size:26px;margin-top:8px">🕌 ✨ 🕌</div></div>
+  <div class="card" style="position:relative;z-index:2;background:rgba(0,0,0,.78);border:none;color:#fff;margin-top:12px"><h2 style="font-family:'Great Vibes';font-size:50px">Walima</h2><div class="orn" style="color:#ffd97a">✦ ─── 🌹 ─── ✦</div><p>FRIDAY, JAN 01, 2027</p><p style="margin:12px 0">Guest Arrival 🕖 7:00 PM<br>Dinner 🕗 8:00 PM</p><p style="font-weight:bold">Daffodils Marquee, Johar Town, Lahore</p><p style="font-size:13px">Plot 79,80,81 Block FTC Johar Town, Opp. Expo Center Gate No.7</p><a class="btn" href="https://maps.google.com/?q=Daffodils+Marquee+Johar+Town+Lahore" target="_blank">📍 LOCATION</a></div>
+  <div style="position:relative;z-index:2;background:rgba(255,247,230,.95);padding:10px 14px;border-radius:12px;margin-top:10px;max-width:420px;width:100%;text-align:center"><p class="dua">Walima Sunnat hai - is khushi me shamil ho kar<br>humein izzat bakhshain 🤲</p></div>
   <button class="next" onclick="document.getElementById('deck').scrollBy({top:window.innerHeight,behavior:'smooth'})">Next 👇</button>
 </div>
 
-<!-- 6 - DRESS CODE - POORI SCREEN -->
-<div class="slide" style="background:#fdf6e3">
-  <div class="hint">5 / 7</div>
+<!-- 6 - DRESS CODE + HADITH -->
+<div class="slide" style="background:linear-gradient(#fdf6e3,#f9e8c8)">
+  <div class="hint">DRESS CODE • 4 / 7</div>
   <div class="script">Dress Code</div>
-  <div class="card" style="margin-top:16px"><div class="row"><div style="background:#fdf6e3;padding:14px;border-radius:12px"><b>WOMEN</b><p style="margin-top:6px">Elegant formal in pastel / jewel tones</p></div><div style="background:#fdf6e3;padding:14px;border-radius:12px"><b>MEN</b><p style="margin-top:6px">Suit or traditional formal wear</p></div></div><p style="margin-top:14px;font-style:italic">Please come in your best - photos will be beautiful! ✨</p></div>
+  <div class="orn">👗 ─── 🌹 ─── 👔</div>
+  <div class="card" style="margin-top:12px"><div class="row"><div style="background:#fdf6e3;padding:14px;border-radius:12px"><b>WOMEN</b><p style="margin-top:6px">Elegant formal in pastel / jewel tones</p><div style="font-size:22px;margin-top:6px">🌸✨</div></div><div style="background:#fdf6e3;padding:14px;border-radius:12px"><b>MEN</b><p style="margin-top:6px">Suit or traditional formal wear</p><div style="font-size:22px;margin-top:6px">🤵✨</div></div></div></div>
+  <div class="card" style="margin-top:12px"><p class="dua">"Nikah meri Sunnat hai"<br><b>- Hadees (Ibn Majah)</b></p><p style="font-size:14px;margin-top:8px">Please come in your best - photos will be beautiful! ✨📸</p></div>
   <button class="next" onclick="document.getElementById('deck').scrollBy({top:window.innerHeight,behavior:'smooth'})">Next 👇</button>
 </div>
 
-<!-- 7 - RSVP - POORI SCREEN -->
+<!-- 7 - RSVP -->
 <div class="slide" style="background:#fdf6e3">
-  <div class="hint">6 / 7</div>
-  <div class="card" style="max-height:82vh;overflow-y:auto"><h2 style="letter-spacing:4px">RSVP</h2><p style="font-style:italic">Kindly confirm your attendance</p>
-    <label style="margin-top:10px">FULL NAME *</label><input placeholder="Your Name">
-    <label>WHATSAPP / PHONE *</label><input placeholder="92 321 1234567">
-    <div class="row"><div><label>ATTENDANCE</label><select><option>Accepts Joyfully</option><option>Regretfully Declines</option></select></div><div><label>GUESTS</label><select><option>1 Guest</option><option>2 Guests</option><option>3 Guests</option><option>4+ Guests</option></select></div></div>
-    <label>WARM DUA</label><textarea rows="2" placeholder="Share your prayers..."></textarea>
-    <a class="btn" style="width:100%" href="https://wa.me/923000000000?text=RSVP - Haroon & Fatima Walima" target="_blank">💬 SEND RSVP VIA WHATSAPP</a></div>
+  <div class="hint">RSVP • 5 / 7</div>
+  <div class="script" style="font-size:44px">RSVP</div>
+  <p class="dua">Kindly confirm your attendance 🤲</p>
+  <div class="card" style="max-height:78vh;overflow-y:auto;margin-top:10px"><label>FULL NAME *</label><input placeholder="Your Name"><label>WHATSAPP / PHONE *</label><input placeholder="92 321 1234567"><div class="row"><div><label>ATTENDANCE</label><select><option>Accepts Joyfully</option><option>Regretfully Declines</option></select></div><div><label>GUESTS</label><select><option>1 Guest</option><option>2 Guests</option><option>3 Guests</option><option>4+ Guests</option></select></div></div><label>WARM DUA</label><textarea rows="2" placeholder="Share your prayers..."></textarea><a class="btn" style="width:100%" href="https://wa.me/923000000000?text=RSVP - Haroon & Fatima Walima" target="_blank">💬 SEND RSVP VIA WHATSAPP</a></div>
   <button class="next" onclick="document.getElementById('deck').scrollBy({top:window.innerHeight,behavior:'smooth'})">Next 👇</button>
 </div>
 
-<!-- 8 - LAST - POORI SCREEN -->
-<div class="slide" style="background:#fdf6e3">
-  <div class="hint">7 / 7</div>
-  <div class="card"><div class="bism" style="font-size:22px">وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَاجًا لِّتَسْكُنُوا إِلَيْهَا وَجَعَلَ بَيْنَكُم مَّوَدَّةً وَرَحْمَةً</div><p style="font-style:italic;margin:12px 0">"And of His signs is that He created for you mates that you may find tranquility in them; and He placed between you affection and mercy." — Surah Ar-Rum [30:21]</p><div class="script">We can't wait to celebrate with you!</div><div class="script"><span>Haroon & Fatima</span></div><br><a class="btn btn-gold" href="https://wa.me/923000000000?text=Haroon%20%26%20Fatima%20Walima%20Invitation" target="_blank">🔗 WHATSAPP SHARE</a></div>
+<!-- 8 - LAST DUA -->
+<div class="slide" style="background:url('https://images.unsplash.com/photo-1519741497674-611481863552?w=900&q=80') center/cover">
+  <div style="position:absolute;inset:0;background:rgba(253,246,227,.94)"></div>
+  <div style="position:relative;z-index:2;width:100%;max-width:420px;text-align:center"><div class="orn">☪️ ✦ ☪️</div><div class="card" style="margin-top:10px"><div class="bism" style="font-size:22px">وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَاجًا لِّتَسْكُنُوا إِلَيْهَا وَجَعَلَ بَيْنَكُم مَّوَدَّةً وَرَحْمَةً</div><p style="font-style:italic;margin:10px 0">"And of His signs is that He created for you mates that you may find tranquility in them; and He placed between you affection and mercy."<br><b>— Surah Ar-Rum [30:21]</b></p><div class="orn">─ ─ ─</div><div class="script">We can't wait to celebrate with you!</div><div class="script"><span>Haroon & Fatima</span></div><p class="dua" style="margin-top:8px">Aapki duaon ke muntazir 🤲❤️</p><br><a class="btn btn-gold" href="https://wa.me/923000000000?text=Haroon%20%26%20Fatima%20Walima%20Invitation" target="_blank">🔗 WHATSAPP SHARE</a></div></div>
   <button class="next" style="background:#a07d1e" onclick="document.getElementById('deck').scrollTo({top:0,behavior:'smooth'})">↺ Start Se Dekho</button>
 </div>
 
