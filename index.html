@@ -2,35 +2,66 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Haroon Weds Fatima | Walima</title>
 <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cormorant+Garamond:wght@500;600;700&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
-html,body{width:100%;background:#fdf6e3;font-family:'Cormorant Garamond',serif;overflow-x:hidden}
-.petal{position:fixed;top:-30px;z-index:9999;pointer-events:none;animation:fall linear forwards}
-@keyframes fall{to{transform:translateY(110vh) rotate(360deg)}}
-#envelope{position:fixed;inset:0;z-index:100;background:#f5ead2;display:flex;flex-direction:column;align-items:center;justify-content:center;cursor:pointer;padding:16px;transition:opacity .9s ease, transform .9s ease;width:100%}
-.env-box{width:100%;max-width:420px;position:relative;animation:floaty 3s ease-in-out infinite}
-@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
-.env-top{width:100%;height:130px;background:#f9f1d8;border:2px solid #c9a86a;border-bottom:none;border-radius:120px 120px 0 0;position:relative;display:flex;align-items:center;justify-content:center;overflow:hidden}
-.env-top:before{content:"🌸🌹🌷🌸🌹🌷🌸🌹🌷";position:absolute;top:12px;left:0;right:0;text-align:center;font-size:22px}
-.env-top:after{content:"🌹 🌸 🌹 🌸 🌹";position:absolute;bottom:8px;left:0;right:0;text-align:center;font-size:20px}
-.env-body{width:100%;background:#fdf6e3;border:2px solid #c9a86a;border-top:none;padding:28px 16px 30px;text-align:center;position:relative}
-.env-body:before{content:"🌹";position:absolute;left:8px;top:50%;font-size:30px}
-.env-body:after{content:"🌹";position:absolute;right:8px;top:50%;font-size:30px}
-.seal{width:86px;height:86px;background:#8b1e2d;border-radius:50%;margin:-45px auto 12px;position:relative;z-index:4;display:flex;align-items:center;justify-content:center;color:#f5d67a;font-size:32px;box-shadow:0 6px 18px #0005;border:3px solid #6d1420}
-.tap{font-size:13px;letter-spacing:4px;color:#8b1e2d;font-weight:bold;margin-top:10px;animation:blink 1.2s infinite}
-@keyframes blink{0%,100%{opacity:1}50%{opacity:.4}}
-/* PAGE - AB POORI SCREEN */
-.page{width:100%;max-width:520px;margin:0 auto;background:#fdf6e3;min-height:100vh;padding:0 0 30px;display:block}
+html,body{width:100%;background:#fdf6e3;font-family:'Cormorant Garamond',serif}
+#envelope{background:#f5ead2;padding:30px 16px 20px;text-align:center;transition:opacity .9s ease, transform .9s ease}
+.env-box{width:100%;max-width:420px;margin:0 auto}
+.env-top{width:100%;height:130px;background:#f9f1d8;border:2px solid #c9a86a;border-bottom:none;border-radius:120px 120px 0 0;display:flex;align-items:center;justify-content:center;font-size:22px}
+.env-body{width:100%;background:#fdf6e3;border:2px solid #c9a86a;border-top:none;padding:28px 16px 30px;text-align:center}
+.seal{width:86px;height:86px;background:#8b1e2d;border-radius:50%;margin:-45px auto 12px;display:flex;align-items:center;justify-content:center;color:#f5d67a;font-size:32px;border:3px solid #6d1420}
+.tap{font-size:13px;letter-spacing:4px;color:#8b1e2d;font-weight:bold;margin-top:10px}
+.page{width:100%;max-width:520px;margin:0 auto;background:#fdf6e3;padding:0 0 30px}
 .hero{width:100%;height:620px;background:url('https://images.unsplash.com/photo-1519741497674-611481863552?w=900&q=80') center/cover no-repeat;position:relative;display:flex;align-items:flex-end;justify-content:center;padding:0 12px 18px}
 .hero:after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 35%,rgba(0,0,0,.55))}
-.hero-card{background:#fdf6e3;width:100%;max-width:480px;padding:20px 16px;text-align:center;border-radius:14px;position:relative;z-index:2;border:2px solid #c9a86a;color:#1a0f0a}
+.hero-card{background:#fdf6e3;width:100%;padding:20px 16px;text-align:center;border-radius:14px;position:relative;z-index:2;border:2px solid #c9a86a;color:#1a0f0a}
 .script{font-family:'Great Vibes',cursive;font-size:52px;line-height:1.1;color:#5a1a1a}
 .script span{color:#a07d1e}
-.bism{font-family:'Amiri',serif;font-size:28px;color:#1a0f0a;line-height:1.4}
-.card{margin:16px 12px;background:#fff7e6;border:2px solid #e8d5a0;border-radius:18px;padding:22px 16px;text-align:center;box-shadow:0 10px 30px #0002;color:#1a0f0a}
-.btn{background:#8b1e2d;color:#fff;border:none;padding:14px 22px;border-radius:30px;font-weight:bold;text-decoration:none;display:inline-block;margin:8px 4px;cursor:pointer}
+.bism{font-family:'Amiri',serif;font-size:28px;color:#1a0f0a}
+.card{margin:16px 12px;background:#fff7e6;border:2px solid #e8d5a0;border-radius:18px;padding:22px 16px;text-align:center;color:#1a0f0a}
+.btn{background:#8b1e2d;color:#fff;border:none;padding:14px 22px;border-radius:30px;font-weight:bold;text-decoration:none;display:inline-block;margin:8px 4px}
 .btn-gold{background:#a07d1e}
-input,select,textarea{width:100%;padding:12px;border:1px solid #d8c99a;border-radius:12px;margin:6px 0 12px;font-size:16
+input,select,textarea{width:100%;padding:12px;border:1px solid #d8c99a;border-radius:12px;margin:6px 0 12px;font-size:16px;background:#fff;color:#000}
+label{font-size:12px;letter-spacing:1px;font-weight:700;text-align:left;display:block}
+.row{display:flex;gap:10px}.row>div{flex:1}
+.heart{width:260px;height:230px;background:#8b1e2d;margin:16px auto;border-radius:50% 50% 50% 50% / 55% 55% 45% 45%;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;position:relative;overflow:hidden}
+</style>
+</head>
+<body>
+
+<!-- LIFAFA - AB YE FIXED NAHI HAI, UPAR HI RAHEGA, DABAO TO AAHISTA SE GAYAB -->
+<div id="envelope" onclick="this.style.opacity='0';this.style.transform='translateY(-20px)';setTimeout(function(){document.getElementById('envelope').style.display='none'},900);">
+  <div class="env-box">
+    <div class="env-top">🌸🌹🌷🌸🌹🌷</div>
+    <div class="env-body">
+      <div class="seal">🌹</div>
+      <div style="font-family:'Great Vibes';font-size:42px;color:#5a1a1a">Wedding Invitation</div>
+      <div style="font-size:13px;letter-spacing:3px;color:#8b1e2d;font-weight:bold;margin-top:10px">🌿 HAROON & FATIMA 🌿</div>
+      <div class="tap">✦ TAP TO OPEN ✦</div>
+      <p style="font-size:12px;color:#888;margin-top:8px">Dabao - lifafa aahista se khulega</p>
+    </div>
+  </div>
+  <p style="color:#8b1e2d;font-size:12px;letter-spacing:2px;margin-top:14px">HAROON WEDS FATIMA • WALIMA • 01 JAN 2027</p>
+</div>
+
+<div class="page">
+  <div class="hero"><div class="hero-card">
+    <div class="bism">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</div>
+    <p style="font-style:italic;font-size:14px;color:#333">IN THE NAME OF ALLAH, THE MOST GRACIOUS, THE MOST MERCIFUL</p>
+    <div class="script" style="margin-top:10px">Haroon & Fatima</div>
+    <p style="letter-spacing:2px;font-size:12px;font-weight:700;color:#333">WALIMA CEREMONY • LAHORE</p>
+  </div></div>
+  <div class="card"><div class="bism">وَخَلَقْنَاكُمْ أَزْوَاجًا</div><p style="font-style:italic">"And We created you in pairs" - Surah An-Naba [78:8]</p><p style="margin-top:12px;font-size:19px">We are honored to welcome you to the Walima ceremony of <b>Haroon</b> Son of Mr. & Mrs. Asif <b>& Fatima</b> Daughter of Mr. & Mrs. Ahmed ❤️</p></div>
+  <div class="card"><div class="script" style="font-size:44px">Save The Date</div>
+    <div class="heart" onclick="document.getElementById('heartCover').style.display='none'"><div id="heartCover" style="position:absolute;inset:0;background:#6d1420;display:flex;flex-direction:column;align-items:center;justify-content:center;z-index:2"><div>✨ ❤️ ✨</div><b>Tap Here</b><i>To reveal date</i></div><div><div style="font-size:12px;letter-spacing:2px">SAVE THE DATE</div><div style="font-family:'Great Vibes';font-size:38px">01 January 2027</div><div>Friday • Lahore</div></div></div>
+    <a class="btn" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Walima+Haroon+%26+Fatima&dates=20270101T140000Z/20270101T180000Z&details=Walima+at+Daffodils+Marquee+Johar+Town+Lahore&location=Daffodils+Marquee+Johar+Town+Lahore" target="_blank">📅 SAVE TO CALENDAR</a></div>
+  <div class="card" style="background:url('https://images.unsplash.com/photo-1519167758481-83f550bb49b3?w=800&q=80') center/cover;color:#fff"><div style="background:rgba(0,0,0,.75);padding:16px;border-radius:14px"><h2 style="font-family:'Great Vibes';font-size:48px">Walima</h2><p>FRIDAY, JAN 01, 2027</p><p style="margin:10px 0">Guest Arrival 🕖 7:00 PM<br>Dinner 🕗 8:00 PM</p><p style="font-weight:bold">Daffodils Marquee, Johar Town, Lahore</p><p style="font-size:14px">Plot 79,80,81 Block FTC Johar Town, Opp. Expo Center Gate No.7</p><a class="btn" href="https://maps.google.com/?q=Daffodils+Marquee+Johar+Town+Lahore" target="_blank">📍 LOCATION</a></div></div>
+  <div class="card"><h2 style="font-family:'Great Vibes';font-size:42px">Dress Code</h2><div class="row"><div style="background:#fdf6e3;padding:14px;border-radius:12px"><b>WOMEN</b><p>Elegant formal in pastel / jewel tones</p></div><div style="background:#fdf6e3;padding:14px;border-radius:12px"><b>MEN</b><p>Suit or traditional formal wear</p></div></div></div>
+  <div class="card"><h2 style="letter-spacing:4px">RSVP</h2><p style="font-style:italic">Kindly confirm your attendance</p>
+    <label>FULL NAME *</label><input placeholder="Your Name">
+    <label>WHATSAPP / PHONE *</label><input placeholder="92 321 1234567">
+    <div class="row"><div><label>ATTENDANCE</label><select><option>Accepts Joyfully</option><option>Regretfully Declines</option></select></div><div><label>GUESTS</label><select><option>1 Guest</option><option>2 Guests</option><option>3 Guests</option><option>4+ Guests</option></select></div></div>
+    <label>WARM DUA</label><textarea
